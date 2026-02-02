@@ -118,19 +118,20 @@ startBtn.addEventListener('click', () => {
         renderSnake();
     }, 300);
 
-    timeInterID = setInterval(()=> {
-        let [min , sec] = time.split("-").map(Number);
+  timeInterID = setInterval(()=> {
+    let [min, sec] = time.split("-").map(Number);
 
-        if(sec < 59) {
-            sec += 1;
-        } else {
-            min+=1
-            sec = 0
-        }
+    if(sec < 59){
+        sec += 1;
+    } else {
+        sec = 0;
+        min += 1;
+    }
 
-        time = `${min}-${sec}`;
-        timeElement.textContent = time;
-    },1000);
+    time = `${min.toString().padStart(2,"0")}-${sec.toString().padStart(2,"0")}`;
+    timeElement.textContent = time;
+}, 1000);
+
 
 });
 
@@ -149,7 +150,22 @@ function restartGame() {
     snake = [{
         y : 3,
         x : 2,
-    }]
+    }];
+
+     timeInterID = setInterval(()=> {
+    let [min, sec] = time.split("-").map(Number);
+
+    if(sec < 59){
+        sec += 1;
+    } else {
+        sec = 0;
+        min += 1;
+    }
+
+    time = `${min.toString().padStart(2,"0")}-${sec.toString().padStart(2,"0")}`;
+    timeElement.textContent = time;
+}, 1000);
+
 
     score = 0;
     time = '00-00'
