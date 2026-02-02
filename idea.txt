@@ -1,0 +1,8 @@
+// blocks[`${row} - ${col}`] = blockDiv; // Property assignment arr[key] = value is ko ham property assignment khata ha yani direct ham key value array ma nhi balka bad ma assign kar ka da sakta ha
+// array bhi ak object he ha array ma extra feature hota ha length index etc 
+
+let blocks = [];
+blocks["sirYasir"] = "Traner";
+console.log(blocks);
+
+jasa ya code ha is ma diect ham key value nhi da sakta ha lakin property arrign kar ka ham bad ham is ma key value bhi dal sakta ha 
